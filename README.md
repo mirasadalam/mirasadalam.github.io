@@ -1,7 +1,9 @@
-# Mir Asad Alam · Portfolio
+# Mir Asad Alam · AI/ML portfolio
 
-[View the portfolio](https://mirasadalam.github.io/) · [GitHub](https://github.com/mirasadalam)
+[Live site](https://mirasadalam.github.io/)
 
-A responsive, static GitHub Pages site. Open index.html directly or run `python -m http.server 8000` in this directory. The chart uses rounded monthly values from the [2018 holdout](https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/reports/test_predictions.csv). Edit the data arrays in chart.js to update it. The portrait uses the public GitHub avatar.
+Static GitHub Pages site published from main. Open index.html or run python -m http.server 8000. No build step, analytics or external services. Theme preference is stored locally.
 
-No build process, analytics or tracking scripts. The theme preference is stored in the browser. The site is published from the root of main.
+- chart.js uses rounded monthly data from the [2018 holdout](https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/reports/test_predictions.csv). The animated surface is illustrative.
+- site.js runs browser versions of [SourceLens](https://github.com/mirasadalam/SourceLens) and [TriageKit](https://github.com/mirasadalam/TriageKit) using the sample passages and synthetic tickets in data.js. No queries are transmitted.
+- 0.jpg, 1.jpg and 2.jpg show the sales analysis, SourceLens and TriageKit respectively. The PDF is the published ML résumé.

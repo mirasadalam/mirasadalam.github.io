@@ -1,70 +1,52 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mir Asad Alam | Machine Learning &amp; Data Science</title>
-<meta name="description" content="Explore Mir Asad Alam’s Python projects in sales forecasting, support ticket classification and information retrieval, alongside his experience in IT and machine learning.">
-<meta name="theme-color" content="#10283a">
-<link rel="canonical" href="https://mirasadalam.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2310283a'/%3E%3Cpath d='M8 29V11l12 14 12-14v18' fill='none' stroke='%2371e4c1' stroke-width='4'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
-<script defer src="chart.js"></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mir Asad Alam | AI/ML Engineer Portfolio</title>
+<meta name="description" content="Explore Mir Asad Alam’s Python projects in sales forecasting, support ticket classification and information retrieval, alongside his experience in IT and machine learning.">
+<meta name="theme-color" content="#f8f9fc">
+<link rel="canonical" href="https://mirasadalam.github.io/">
+
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="chart.js"></script><script defer src="data.js"></script><script defer src="site.js"></script>
+</head><body>
+<a href="#main" class="skip">Skip to content</a>
 <header><div class="wrap bar">
-<a class="brand" href="#main"><span class="mark">MA</span> Mir Asad Alam</a>
-<nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<button id="theme" aria-label="Switch to dark theme" title="Change theme">◐</button>
+<a class="brand" href="#main"><svg viewBox="0 0 40 36" width="38" aria-hidden="true"><path fill="currentColor" d="M0 31 13 4h7L7 31zm12 0L25 4h7L19 31zm13 0 6-13 7 13z"/></svg>Mir Asad Alam</a>
+<nav id="nav"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<div class="tools"><button id="theme" aria-label="Switch to dark theme"><svg width="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></button><a class="contact" href="#contact">Get in touch ↗</a><button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button></div>
 </div></header>
 <main id="main">
 <div class="wrap hero">
-<div class="intro">
-<div class="status"><i></i> Open to entry-level roles</div>
+<div class="intro"><div class="status"><i></i>Available for work</div>
 <h1>Mir Asad Alam<span>.</span></h1>
-<h2>Machine learning &amp; data science</h2>
-<p>I’m an AI and machine learning intern at Full Stack Academy in Hyderabad. I use Python to forecast retail sales, classify support requests and help people find answers in documentation.</p>
-<div class="actions"><a class="primary" href="#projects">Explore projects <span>↓</span></a><a class="secondary" href="Syed-Mir-Asad-Alam-ML-Engineer.pdf">Resume (PDF) ↗</a><a class="secondary" href="#contact">Get in touch ↗</a></div>
+<div class="role">Aspiring AI/ML Engineer</div>
+<p>I build machine learning tools for forecasting, document search and support automation. I’m an MCA graduate and AI Specialist Trainee based in Hyderabad, India.</p>
+<div class="actions"><a class="primary" href="#projects">View projects <span>↓</span></a><a class="secondary" href="Syed-Mir-Asad-Alam-ML-Engineer.pdf" download><svg width="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4"/></svg>Download résumé</a></div>
+<div class="social"><a href="https://github.com/mirasadalam">GitHub ↗</a><a href="https://www.linkedin.com/in/mir-asad-alam-6957801b0/">LinkedIn ↗</a><a href="mailto:asadalam232@gmail.com">Email ↗</a></div></div>
+<figure class="terrain"><canvas id="land" width="1200" height="920" aria-label="Illustration of a mathematical surface in blue dots"></canvas><figcaption>Fig. 01 &nbsp; / &nbsp; Loss landscape</figcaption><button id="motion" aria-label="Pause animation">Ⅱ</button></figure>
 </div>
-<figure class="panel">
-<div class="cap"><span>Forecast explorer</span><span>2018 / USD</span></div>
-<h3>Monthly retail sales</h3>
-<div class="legend"><span>● &nbsp;Actual</span><span>┄ &nbsp;Ridge forecast</span></div>
-<svg id="plot" viewBox="0 0 480 224" role="img" aria-label="Monthly sales in the fictional Superstore sample compared with Ridge forecasts. November had the highest sales and largest error."></svg>
-<div class="selector"><button id="prev" aria-label="Previous month">‹</button><output id="month" aria-live="polite">November</output><button id="next" aria-label="Next month">›</button></div>
-<div class="values"><div>Actual<strong id="actual">$118,448</strong></div><div>Forecast<strong id="pred">$84,118</strong></div><div>Forecast error<strong id="err">−$34,330</strong></div></div>
-<figcaption>Superstore sample · <a href="https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/reports/test_predictions.csv">View source data ↗</a></figcaption>
-</figure>
-</div>
-<section class="wrap" id="projects">
-<div class="label">01 / Portfolio</div><h2>Selected projects</h2>
-<article class="feature">
-<div><small>Retail analytics · Forecasting</small><h3>Sales Data Analysis &amp; Prediction</h3>
-<p>Why did furniture rank second in sales but earn a margin of just 2.49%? I analyzed 9,994 order lines from Tableau’s fictional Superstore dataset and found that tables alone lost $17,725.</p>
-<p>For the 2018 test year, Ridge reduced monthly root mean squared error by <b>25.1%</b> compared with repeating the prior year’s sales. Linear regression had the lowest mean absolute error.</p>
-<div class="tags"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Jupyter</span></div>
-<div class="links"><a href="https://github.com/mirasadalam/sales-data-analysis-prediction">GitHub ↗</a><a href="https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/notebooks/sales_analysis.ipynb">Read notebook ↗</a></div></div>
-<div class="results"><h4>Monthly forecast error</h4><p>Root mean squared error in USD · 2018</p>
-<div>Previous year <b>$18,986</b></div><meter min="0" max="20000" value="18986">18986</meter>
-<div>Linear regression <b>$14,558</b></div><meter min="0" max="20000" value="14558">14558</meter>
-<div>Ridge regression <b>$14,214</b></div><meter min="0" max="20000" value="14214">14214</meter>
-<p>Lower is better. Even the best model underestimated November sales by about $34,330.</p></div>
-</article>
-<div class="pair">
-<article><small>Text classification</small><h3>TriageKit</h3><p>Which tickets need a person? A naïve Bayes classifier routes requests to billing, access or technical support. On 12 synthetic test cases it correctly routed seven and left five for review.</p><div class="tags"><span>Python</span><span>Naïve Bayes</span><span>NLP</span></div><a href="https://github.com/mirasadalam/TriageKit">View on GitHub ↗</a></article>
-<article><small>Information retrieval</small><h3>SourceLens</h3><p>A search tool for Markdown help articles. It ranks paragraphs with BM25 and displays each matching passage with its filename and paragraph number so readers can verify the result.</p><div class="tags"><span>Python</span><span>BM25</span><span>Search</span></div><a href="https://github.com/mirasadalam/SourceLens">View on GitHub ↗</a></article>
+<section class="wrap" id="projects"><small>01 / Portfolio</small><div class="heading"><h2>Selected projects</h2><a href="https://github.com/mirasadalam?tab=repositories">All repositories ↗</a></div>
+<div class="grid"><article><button class="art a0" data-open="0" aria-label="Open Sales forecasting demo"><canvas width="800" height="400"></canvas><span>01 / Regression</span><b>↗</b></button><div class="card"><h3>Sales forecasting</h3><p>Can a model beat last year’s monthly sales? I tested three forecasts on a full year of unseen retail data.</p><div class="tags"><span>Python</span><span>pandas</span><span>scikit-learn</span></div><div class="links"><button data-open="0">Try demo →</button><a href="https://github.com/mirasadalam/sales-data-analysis-prediction">Source code ↗</a></div></div></article><article><button class="art a1" data-open="1" aria-label="Open SourceLens demo"><canvas width="800" height="400"></canvas><span>02 / Information retrieval</span><b>↗</b></button><div class="card"><h3>SourceLens</h3><p>Search a help center and see the exact file and paragraph behind each result.</p><div class="tags"><span>Python</span><span>BM25</span><span>Markdown</span></div><div class="links"><button data-open="1">Try demo →</button><a href="https://github.com/mirasadalam/SourceLens">Source code ↗</a></div></div></article><article><button class="art a2" data-open="2" aria-label="Open TriageKit demo"><canvas width="800" height="400"></canvas><span>03 / Text classification</span><b>↗</b></button><div class="card"><h3>TriageKit</h3><p>Route a support ticket to the right team or send it to a person when the model is uncertain.</p><div class="tags"><span>Python</span><span>Naïve Bayes</span><span>NLP</span></div><div class="links"><button data-open="2">Try demo →</button><a href="https://github.com/mirasadalam/TriageKit">Source code ↗</a></div></div></article></div>
+<details><summary>What I plan to build next</summary><p><b>Document assistant with RAG.</b> Extend SourceLens with embeddings and a language model, then test whether each answer is supported by its citations.</p><p><b>Customer churn prediction.</b> Train and deploy a classifier, compare it against a simple baseline and measure how many at-risk customers it misses.</p></details></section>
+<section class="wrap split" id="skills"><div><small>02 / Toolkit</small><h2>Technical skills</h2></div><div class="skills"><div><h3>Programming</h3><div class="tags"><span>Python</span><span>SQL</span><span>Git</span><span>Jupyter</span></div></div><div><h3>Machine learning</h3><div class="tags"><span>scikit-learn</span><span>Regression</span><span>Classification</span><span>Model evaluation</span></div></div><div><h3>Data science</h3><div class="tags"><span>pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span></div></div><div><h3>Language & search</h3><div class="tags"><span>NLP</span><span>BM25</span><span>Text classification</span></div></div><div><h3>Cybersecurity & IT</h3><div class="tags"><span>Network security</span><span>Linux</span><span>Access management</span><span>Azure</span></div></div></div></section>
+<section class="wrap split" id="experience"><div><small>03 / Timeline</small><h2>Experience<br> &amp; training</h2></div><div><div class="job"><small>Sep 2026 — Present</small><div><h3>AI Specialist Trainee</h3><b>Full Stack Academy · Training</b><p>Studying machine learning, NLP and generative AI through Python projects, with a focus on retrieval and model evaluation.</p></div></div>
+<div class="job"><small>Oct 2022 — Mar 2025</small><div><h3>IT Support Engineer</h3><b>Webinflo · Intern, then full-time</b><p>Provided Tier 1 and Tier 2 support, managed access across internal tools and maintained a knowledge base. Helped automate recurring tasks, saving teams an estimated 15 hours per week.</p></div></div>
+<div class="job"><small>2023</small><div><h3>Cyber Security Analyst Intern</h3><b>Nexson IT Academy</b><p>Cleaned and explored cybercrime datasets to identify patterns and document findings.</p></div></div>
+<div class="job"><small>Jul — Sep 2022</small><div><h3>Cloud Engineering Intern</h3><b>Full Stack Academy</b><p>Completed practical training in Microsoft Azure, cloud infrastructure and automation.</p></div></div>
+<div class="job"><small>2022</small><div><h3>Machine Learning Intern</h3><b>IntelliCloud Apps Private Limited</b><p>Prepared network traffic data and evaluated semi-supervised classification methods for detecting DDoS traffic in Python.</p></div></div>
 </div></section>
-<section class="wrap" id="experience"><div class="label">02 / Background</div><h2>Experience</h2>
-<div class="job"><small>Sep 2026 — Present</small><div><h3>AI &amp; ML Engineer Trainee</h3><b>Full Stack Academy · Internship</b><p>Studying machine learning, NLP and generative AI through Python projects, with a focus on retrieval and model evaluation.</p></div></div>
-<div class="job"><small>Oct 2022 — Mar 2025</small><div><h3>IT Support Engineer</h3><b>Webinflo · Intern, then full-time</b><p>Provided Tier 1 and Tier 2 support, managed access across internal tools and maintained a knowledge base. Helped automate recurring tasks, saving teams an estimated 15 hours per week.</p></div></div>
-<div class="job"><small>May — Aug 2023</small><div><h3>Cyber Security Analyst Intern</h3><b>Nexson IT Academy</b><p>Cleaned and explored cybercrime datasets to identify patterns and document findings.</p></div></div>
-<div class="job"><small>Jul — Sep 2022</small><div><h3>Cloud Engineering Intern</h3><b>Full Stack Academy</b><p>Completed practical training in Microsoft Azure, cloud infrastructure and automation.</p></div></div>
-<div class="job"><small>Mar — Jun 2022</small><div><h3>Machine Learning Intern</h3><b>IntelliCloud Apps Private Limited</b><p>Prepared network traffic data and evaluated semi-supervised classification methods for detecting DDoS traffic in Python.</p></div></div>
-</section>
-<section class="wrap" id="about"><div class="label">03 / About</div>
-<div class="about"><div><img src="https://github.com/mirasadalam.png?size=240" width="88" height="88" alt="Mir Asad Alam" loading="lazy"><h2>From IT support to ML</h2><p>Working in support taught me how much time people spend finding the right document or routing a request. Those problems inspired SourceLens and TriageKit. Today I’m interested in how to measure when a model helps and where it falls short.</p><h4>Tools I use</h4><p>Python, SQL, NumPy, pandas, Matplotlib, Seaborn, scikit-learn, Git and Jupyter Notebook.</p></div>
-<div><h3>Education</h3><h4>MCA · Artificial Intelligence</h4><p>Osmania University · 2022–2024</p><h4>BCA · Computer Science</h4><p>Osmania University · 2019–2022</p><h3>Selected credentials</h3><p>Cybersecurity Professional Certificate<br><a href="https://www.linkedin.com/learning/certificates/af156858753f1fc572cf806152d1412f0af1095c446b149563d078bb2e8b2414/">Generative AI by Microsoft ↗</a></p></div></div></section>
+<section class="wrap split" id="about"><div><small>04 / About</small><h2>From IT support to machine learning</h2><p>In IT support, I saw how much time people spent finding a document or routing a request. That’s where SourceLens and TriageKit started. I’m interested in when a model helps and when a person should take over.</p></div><div><h3>Education</h3><h4>MCA · Artificial Intelligence</h4><p>Osmania University · 2022–2024</p><h4>BCA · Computer Applications</h4><p>Osmania University · 2019–2022</p><h3>Certifications</h3><p>Microsoft Azure Fundamentals<br>Cybersecurity Professional · U.S. Council<br><a href="https://www.linkedin.com/learning/certificates/af156858753f1fc572cf806152d1412f0af1095c446b149563d078bb2e8b2414/">Career Essentials in Generative AI · Microsoft and LinkedIn ↗</a></p></div></section>
 </main>
-<footer id="contact"><div class="wrap"><div class="label">04 / Contact</div><h2>Let’s talk.</h2><p>I’m open to entry-level machine learning engineering and data science roles.</p><a class="email" href="mailto:asadalam232@gmail.com">asadalam232@gmail.com ↗</a><div class="links"><a href="https://www.linkedin.com/in/mir-asad-alam-6957801b0/">LinkedIn ↗</a><a href="https://github.com/mirasadalam">GitHub ↗</a><a href="#main">Back to top ↑</a></div></div></footer>
-</body></html>
+<footer id="contact"><div class="wrap"><small>05 / Contact</small><h2>Let’s talk.</h2><p>Available immediately for entry-level AI/ML engineering and data science roles in Hyderabad or remotely in India.</p><a class="email" href="mailto:asadalam232@gmail.com">asadalam232@gmail.com ↗</a><div class="social"><a href="https://www.linkedin.com/in/mir-asad-alam-6957801b0/">LinkedIn ↗</a><a href="https://github.com/mirasadalam">GitHub ↗</a><a href="Syed-Mir-Asad-Alam-ML-Engineer.pdf">Résumé ↗</a><a href="#main">Back to top ↑</a></div></div></footer>
+<dialog id="demo0" aria-labelledby="title0"><button class="close" aria-label="Close demo">×</button><small>Interactive demo / 01</small><h2 id="title0">Sales forecasting</h2><p>I analyzed 9,994 order lines from Tableau’s fictional Superstore dataset. Furniture ranked second by revenue but earned a 2.49% margin. Tables alone lost $17,725.</p><figure class="panel">
+<div class="cap"><span>Forecast explorer</span><span>2018 / USD</span></div>
+<h3>Monthly retail sales</h3>
+<div class="legend"><span>● &nbsp;Actual</span><span>┄ &nbsp;Ridge forecast</span></div>
+<svg id="plot" viewBox="0 0 480 224" role="img" aria-label="Monthly sales in the fictional Superstore sample compared with Ridge forecasts. November had the highest sales and largest error."></svg>
+<div class="selector"><button id="prev" aria-label="Previous month">‹</button><output id="month" aria-live="polite">November</output><button id="next" aria-label="Next month">›</button></div>
+<div class="values"><div>Actual<strong id="actual">$118,448</strong></div><div>Forecast<strong id="pred">$84,118</strong></div><div>Forecast error<strong id="err">−$34,330</strong></div></div>
+<figcaption>Superstore sample · <a href="https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/reports/test_predictions.csv">View source data ↗</a></figcaption>
+</figure>
+<h3>25.1% lower forecast error</h3><p>I trained on earlier months and held out 2018. Ridge regression reduced monthly RMSE from $18,986 for the seasonal baseline to $14,214. Linear regression scored $14,558 and had the lowest mean absolute error. November was the biggest miss.</p><a href="https://github.com/mirasadalam/sales-data-analysis-prediction/blob/main/notebooks/sales_analysis.ipynb">View notebook ↗</a><div class="links"><a href="https://github.com/mirasadalam/sales-data-analysis-prediction">Source code ↗</a></div><details><summary>Original project screenshot</summary><a href="0.jpg"><img loading="lazy" src="0.jpg" alt="Sales forecasting project screenshot"></a></details></dialog><dialog id="demo1" aria-labelledby="title1"><button class="close" aria-label="Close demo">×</button><small>Interactive demo / 02</small><h2 id="title1">SourceLens</h2><p>Search nine sample help paragraphs using BM25. Try “refund invoice” or “file upload”. Exact words matter, so synonyms can miss relevant passages.</p><form><label>Sample query<input maxlength="500" required value="When do password reset links expire?"></label><button class="primary">Search</button></form><div class="answer" aria-live="polite"></div><p class="hint">Runs locally in your browser. Scores rank passages by relevance.</p><div class="links"><a href="https://github.com/mirasadalam/SourceLens">Source code ↗</a></div><details><summary>Original project screenshot</summary><a href="1.jpg"><img loading="lazy" src="1.jpg" alt="SourceLens project screenshot"></a></details></dialog><dialog id="demo2" aria-labelledby="title2"><button class="close" aria-label="Close demo">×</button><small>Interactive demo / 03</small><h2 id="title2">TriageKit</h2><p>I trained a naïve Bayes classifier on 24 synthetic tickets. At a 70% threshold it routed seven of 12 test tickets correctly and deferred five. Try “invoice missing” to see an ambiguous case.</p><form><label>Sample ticket<input maxlength="500" required value="My login code expired"></label><button class="primary">Route ticket</button></form><div class="answer" aria-live="polite"></div><p class="hint">Runs locally in your browser. Scores are uncalibrated. This small test cannot establish production accuracy.</p><div class="links"><a href="https://github.com/mirasadalam/TriageKit">Source code ↗</a></div><details><summary>Original project screenshot</summary><a href="2.jpg"><img loading="lazy" src="2.jpg" alt="TriageKit project screenshot"></a></details></dialog></body></html>
